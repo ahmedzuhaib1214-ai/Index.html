@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dive Deep into Data | Mohammed Mushtaque Ahmed</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f4f7fb;color:#222;}
+nav{background:#0a192f;padding:15px;text-align:center;}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;}
+header{background:linear-gradient(to right,#0a192f,#112240);color:white;padding:100px 20px;text-align:center;}
+section{padding:60px 20px;max-width:1100px;margin:auto;}
+.btn{background:#ff6b00;color:white;padding:10px 20px;border-radius:25px;text-decoration:none;}
+footer{background:#020c1b;color:#aaa;text-align:center;padding:20px;}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="projects.html">Projects</a>
+<a href="blog.html">Blog</a>
+<a href="resume.html">Resume</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header>
+<h1>Dive Deep into Data</h1>
+<p>Data Analytics | SQL | Power BI | Excel</p>
+<a class="btn" href="projects.html">View My Projects</a>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>
+I am Mohammed Mushtaque Ahmed, a career transition professional building strong foundations in Data Analytics.
+I specialize in SQL, Power BI, and Excel, and I focus on real-world projects that demonstrate business impact.
+</p>
+</section>
+
+<footer>
+<p>© 2026 Dive Deep into Data</p>
+</footer>
+
+</body>
+</html>
